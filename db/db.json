@@ -1,0 +1,112 @@
+{
+  "users": [
+    {
+      "name": "abc",
+      "email": "abc@gmail",
+      "phone": 123456789,
+      "password": "abc@123",
+      "id": "03e3"
+    },
+    {
+      "name": "def",
+      "email": "def@gmail",
+      "phone": 456753258,
+      "password": "def@456",
+      "id": "91d4"
+    }
+  ],
+  "opent": [
+    {
+      "date": "1989-01-01",
+      "share": "REL",
+      "share_price": 120,
+      "Qty": 10,
+      "Total_price": 2000,
+      "type": "Buy",
+      "id": "09c8"
+    },
+    {
+      "date": "1989-01-01",
+      "share": "REL",
+      "share_price": 200,
+      "Qty": 10,
+      "Total_price": 200,
+      "type": "Sell",
+      "id": "b916"
+    },
+    {
+      "date": "1989-01-01",
+      "share": "REL",
+      "share_price": 120,
+      "Qty": 15,
+      "Total_price": 2000,
+      "type": "Buy",
+      "id": "dc86"
+    },
+    {
+      "date": "1989-01-05",
+      "share": "REL",
+      "share_price": 100,
+      "Qty": 25,
+      "Total_price": 1000,
+      "type": "Sell",
+      "id": "5c7f"
+    },
+    {
+      "date": "1989-01-05",
+      "share": "REL",
+      "share_price": 200,
+      "Qty": 25,
+      "Total_price": 1500,
+      "type": "Buy",
+      "id": "2c1a"
+    }
+  ],
+  "compt": [
+    {
+      "date": "1989-01-01",
+      "share": "REL",
+      "share_price": 120,
+      "Qty": 10,
+      "Total_price": 2000,
+      "type": "Buy",
+      "id": "04aa"
+    },
+    {
+      "date": "1989-01-01",
+      "share": "REL",
+      "share_price": 200,
+      "Qty": 10,
+      "Total_price": 200,
+      "type": "Sell",
+      "id": "6b79"
+    },
+    {
+      "date": "1989-01-01",
+      "share": "REL",
+      "share_price": 120,
+      "Qty": 15,
+      "Total_price": 2000,
+      "type": "Buy",
+      "id": "e8d1"
+    },
+    {
+      "date": "1989-01-05",
+      "share": "REL",
+      "share_price": 100,
+      "Qty": 25,
+      "Total_price": 1000,
+      "type": "Sell",
+      "id": "7020"
+    },
+    {
+      "date": "1989-01-05",
+      "share": "REL",
+      "share_price": 200,
+      "Qty": 25,
+      "Total_price": 1500,
+      "type": "Buy",
+      "id": "0d6e"
+    }
+  ]
+}
